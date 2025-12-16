@@ -1,0 +1,32 @@
+New Order
+Burger x 1 = Rs.100
+Pizza x 2 = Rs.300
+Sandwich x 1 = Rs.80
+Pastry x 3 = Rs.210
+Total: Rs.690
+------------------------------
+New Order
+Burger x 1 = Rs.100
+Pizza x 2 = Rs.300
+Sandwich x 1 = Rs.80
+Pastry x 3 = Rs.210
+Total: Rs.690
+------------------------------
+New Order
+Burger x 2 = Rs.200
+Pizza x 1 = Rs.150
+Sandwich x 2 = Rs.160
+Pastry x 2 = Rs.140
+Total: Rs.650
+------------------------------
+New Order
+Burger x 1 = Rs.100
+Pizza x 2 = Rs.300
+Total: Rs.400
+------------------------------
+New Order
+Burger x 1 = Rs.100
+Pizza x 2 = Rs.300
+Sandwich x 1 = Rs.80
+Total: Rs.480
+------------------------------
